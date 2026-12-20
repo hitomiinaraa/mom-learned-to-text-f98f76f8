@@ -15,3 +15,4 @@ import { mkdirSync, writeFileSync } from "node:fs";
 const entry = "HI EVERYONE, DON'T TELL DAD I HID HIS GOOD SCISSORS SO HE'D STOP CUTTING MY PLANTS. HOW DO I UNSEND. Love, Mom 💀";
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", entry + "\n", "utf8");
+// Revision note: the thread still glows whenever her name lights up the lock screen.
